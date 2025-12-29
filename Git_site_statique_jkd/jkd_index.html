@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VoyageAventure - Agence de Voyage Locale</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Découvrez des expériences de voyage uniques avec VoyageAventure. Circuits, activités et aventures dans votre région.">
+    <meta name="keywords" content="voyage, aventure, circuits, activités, local, tourisme">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✈️</text></svg>">
+    
+    <!-- Fonts Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Swiper CSS (Carousel) -->
+    <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css">
+    
+    <!-- Leaflet CSS (Carte interactive) -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    
+    <!-- Notre fichier CSS principal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <!-- Logo de l'agence -->
+            <a href="#" class="logo">Voyage<span>Aventure</span></a>
+            
+            <!-- Bouton menu mobile -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu mobile">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <!-- Menu principal -->
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#accueil" class="nav-link">Accueil</a></li>
+                <li><a href="#destinations" class="nav-link">Destinations</a></li>
+                <li><a href="#circuits" class="nav-link">Circuits</a></li>
+                <li><a href="#activites" class="nav-link">Activités</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#contact" class="btn-reserver">Réserver</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Section Hero (En-tête principale) -->
+    <section class="hero" id="accueil">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1>Vivez l'Aventure <span>Autrement</span></h1>
+                <p>Découvrez des expériences de voyage uniques, hors des sentiers battus, dans les plus beaux sites de notre région.</p>
+                <a href="#destinations" class="btn-hero">Explorer nos circuits</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Destinations -->
+    <section class="destinations" id="destinations">
+        <div class="container">
+            <h2 class="section-title">Destinations <span>Phares</span></h2>
+            <p class="section-subtitle">Découvrez nos destinations les plus prisées</p>
+            
+            <div class="destinations-grid">
+                <!-- Carte Destination 1 -->
+                <div class="destination-card">
+                    <div class="destination-img">
+                        <!-- Image via placeholder - vous pouvez la remplacer -->
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Montagnes des Alpes">
+                        <div class="destination-price">À partir de 299€</div>
+                    </div>
+                    <div class="destination-info">
+                        <h3>Montagnes des Alpes</h3>
+                        <div class="destination-meta">
+                            <span><i class="fas fa-calendar"></i> 3-7 jours</span>
+                            <span><i class="fas fa-user"></i> 2-8 personnes</span>
+                        </div>
+                        <p>Randonnées spectaculaires et nuits en refuge de montagne.</p>
+                        <div class="destination-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.5 (128 avis)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carte Destination 2 -->
+                <div class="destination-card">
+                    <div class="destination-img">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Côte Vermeille">
+                        <div class="destination-price">À partir de 189€</div>
+                    </div>
+                    <div class="destination-info">
+                        <h3>Côte Vermeille</h3>
+                        <div class="destination-meta">
+                            <span><i class="fas fa-calendar"></i> 2-5 jours</span>
+                            <span><i class="fas fa-user"></i> 1-6 personnes</span>
+                        </div>
+                        <p>Kayak, plongée et villages de pêcheurs authentiques.</p>
+                        <div class="destination-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>5.0 (96 avis)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carte Destination 3 -->
+                <div class="destination-card">
+                    <div class="destination-img">
+                        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Vallée des Châteaux">
+                        <div class="destination-price">À partir de 159€</div>
+                    </div>
+                    <div class="destination-info">
+                        <h3>Vallée des Châteaux</h3>
+                        <div class="destination-meta">
+                            <span><i class="fas fa-calendar"></i> 1-3 jours</span>
+                            <span><i class="fas fa-user"></i> 2-12 personnes</span>
+                        </div>
+                        <p>Circuits historiques et dégustations de vins locaux.</p>
+                        <div class="destination-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.5 (201 avis)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Circuits -->
+    <section class="circuits" id="circuits">
+        <div class="container">
+            <h2 class="section-title">Nos <span>Circuits</span></h2>
+            <p class="section-subtitle">Des itinéraires soigneusement conçus pour une expérience unique</p>
+            
+            <!-- Tabs de filtrage -->
+            <div class="circuits-tabs">
+                <button class="tab-btn active" data-tab="tous">Tous</button>
+                <button class="tab-btn" data-tab="aventure">Aventure</button>
+                <button class="tab-btn" data-tab="decouverte">Découverte</button>
+                <button class="tab-btn" data-tab="famille">Famille</button>
+                <button class="tab-btn" data-tab="romantique">Romantique</button>
+            </div>
+            
+            <!-- Grille de circuits -->
+            <div class="circuits-grid">
+                <!-- Circuit 1 -->
+                <div class="circuit-card" data-category="aventure">
+                    <div class="circuit-header">
+                        <h3>Traversée des Alpes</h3>
+                        <span class="circuit-duration">5 jours</span>
+                    </div>
+                    <div class="circuit-body">
+                        <p>Randonnée alpine avec guides experts, nuits en refuge et ascension de sommets.</p>
+                        <ul class="circuit-features">
+                            <li><i class="fas fa-check"></i> Guide certifié</li>
+                            <li><i class="fas fa-check"></i> Matériel inclus</li>
+                            <li><i class="fas fa-check"></i> Pension complète</li>
+                        </ul>
+                    </div>
+                    <div class="circuit-footer">
+                        <span class="circuit-price">499€ /personne</span>
+                        <button class="btn-circuit">Détails</button>
+                    </div>
+                </div>
+
+                <!-- Circuit 2 -->
+                <div class="circuit-card" data-category="decouverte">
+                    <div class="circuit-header">
+                        <h3>Route des Vins</h3>
+                        <span class="circuit-duration">3 jours</span>
+                    </div>
+                    <div class="circuit-body">
+                        <p>Découverte des domaines viticoles avec dégustations et hébergement chez l'habitant.</p>
+                        <ul class="circuit-features">
+                            <li><i class="fas fa-check"></i> Visites de caves</li>
+                            <li><i class="fas fa-check"></i> Dégustations</li>
+                            <li><i class="fas fa-check"></i> Logement inclus</li>
+                        </ul>
+                    </div>
+                    <div class="circuit-footer">
+                        <span class="circuit-price">299€ /personne</span>
+                        <button class="btn-circuit">Détails</button>
+                    </div>
+                </div>
+
+                <!-- Circuit 3 -->
+                <div class="circuit-card" data-category="famille">
+                    <div class="circuit-header">
+                        <h3>Aventure Familiale</h3>
+                        <span class="circuit-duration">2 jours</span>
+                    </div>
+                    <div class="circuit-body">
+                        <p>Activités adaptées aux enfants : accrobranche, parc animalier et ateliers nature.</p>
+                        <ul class="circuit-features">
+                            <li><i class="fas fa-check"></i> Enfants -50%</li>
+                            <li><i class="fas fa-check"></i> Activités adaptées</li>
+                            <li><i class="fas fa-check"></i> Repas inclus</li>
+                        </ul>
+                    </div>
+                    <div class="circuit-footer">
+                        <span class="circuit-price">199€ /famille</span>
+                        <button class="btn-circuit">Détails</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Activités -->
+    <section class="activities" id="activites">
+        <div class="container">
+            <h2 class="section-title">Activités <span>À la Carte</span></h2>
+            <p class="section-subtitle">Composez votre voyage avec nos activités individuelles</p>
+            
+            <!-- Slider d'activités avec Swiper -->
+            <div class="activities-slider">
+                <div class="swiper activitiesSwiper">
+                    <div class="swiper-wrapper">
+                        <!-- Activité 1 -->
+                        <div class="swiper-slide activity-card">
+                            <div class="activity-icon">
+                                <i class="fas fa-hiking"></i>
+                            </div>
+                            <h3>Randonnée Guidée</h3>
+                            <p>Demi-journée avec guide naturaliste. Niveaux débutant à expert.</p>
+                            <span class="activity-price">45€ /personne</span>
+                            <button class="btn-activity">Réserver</button>
+                        </div>
+
+                        <!-- Activité 2 -->
+                        <div class="swiper-slide activity-card">
+                            <div class="activity-icon">
+                                <i class="fas fa-water"></i>
+                            </div>
+                            <h3>Kayak de Mer</h3>
+                            <p>Exploration des criques et grottes marines. Matériel fourni.</p>
+                            <span class="activity-price">35€ /personne</span>
+                            <button class="btn-activity">Réserver</button>
+                        </div>
+
+                        <!-- Activité 3 -->
+                        <div class="swiper-slide activity-card">
+                            <div class="activity-icon">
+                                <i class="fas fa-utensils"></i>
+                            </div>
+                            <h3>Atelier Culinaire</h3>
+                            <p>Cuisine locale avec un chef. Repas inclus avec produits du terroir.</p>
+                            <span class="activity-price">65€ /personne</span>
+                            <button class="btn-activity">Réserver</button>
+                        </div>
+
+                        <!-- Activité 4 -->
+                        <div class="swiper-slide activity-card">
+                            <div class="activity-icon">
+                                <i class="fas fa-camera"></i>
+                            </div>
+                            <h3>Photographie Nature</h3>
+                            <p>Workshop photo avec photographe professionnel. Matériel en option.</p>
+                            <span class="activity-price">55€ /personne</span>
+                            <button class="btn-activity">Réserver</button>
+                        </div>
+
+                        <!-- Activité 5 -->
+                        <div class="swiper-slide activity-card">
+                            <div class="activity-icon">
+                                <i class="fas fa-bicycle"></i>
+                            </div>
+                            <h3>VTT Descente</h3>
+                            <p>Parcours VTT en montagne avec guide. Location vélo incluse.</p>
+                            <span class="activity-price">40€ /personne</span>
+                            <button class="btn-activity">Réserver</button>
+                        </div>
+                    </div>
+                    <!-- Pagination du slider -->
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Carte Interactive -->
+    <section class="map-section">
+        <div class="container">
+            <h2 class="section-title">Explorez Notre <span>Région</span></h2>
+            <p class="section-subtitle">Découvrez les points d'intérêt sur notre carte interactive</p>
+            
+            <div class="map-container">
+                <!-- Conteneur de la carte Leaflet -->
+                <div id="map"></div>
+                <!-- Légende de la carte -->
+                <div class="map-legend">
+                    <h4>Légende :</h4>
+                    <ul>
+                        <li><i class="fas fa-hiking" style="color: #2ecc71;"></i> Randonnée</li>
+                        <li><i class="fas fa-utensils" style="color: #e74c3c;"></i> Restauration</li>
+                        <li><i class="fas fa-bed" style="color: #3498db;"></i> Hébergement</li>
+                        <li><i class="fas fa-camera" style="color: #9b59b6;"></i> Photo</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section FAQ -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Questions <span>Fréquentes</span></h2>
+            
+            <div class="faq-container">
+                <!-- Question 1 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Quelles sont les conditions d'annulation ?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Annulation gratuite jusqu'à 7 jours avant la date. Entre 7 et 3 jours : 50% de frais. Moins de 3 jours : non remboursable. Assurances annulation disponibles.</p>
+                    </div>
+                </div>
+
+                <!-- Question 2 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Le matériel est-il fourni ?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Oui, tout le matériel nécessaire est fourni (équipement de sécurité, matériel technique). Prévoir seulement des chaussures adaptées et vêtements de sport.</p>
+                    </div>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Y a-t-il des réductions pour les groupes ?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Oui : -10% pour 4-6 personnes, -15% pour 7-10 personnes, -20% pour plus de 10 personnes. Contactez-nous pour les groupes scolaires ou entreprises.</p>
+                    </div>
+                </div>
+
+                <!-- Question 4 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Quel niveau physique est requis ?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Nous proposons des activités pour tous niveaux. Chaque circuit est classé (facile, moyen, difficile) avec des indications claires sur l'effort requis.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Informations de contact -->
+                <div class="contact-info">
+                    <h2 class="section-title">Contactez-<span>Nous</span></h2>
+                    <p>Prêt à vivre l'aventure ? Notre équipe est là pour vous conseiller.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Adresse</h4>
+                                <p>12 Rue de l'Aventure<br>75000 Paris, France</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Téléphone</h4>
+                                <p>+33 1 23 45 67 89</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>contact@voyageaventure.fr</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Liens sociaux -->
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Formulaire de contact -->
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Votre nom" required aria-label="Nom">
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" placeholder="Votre email" required aria-label="Email">
+                        </div>
+                        
+                        <div class="form-group">
+                            <select required aria-label="Sujet du message">
+                                <option value="" disabled selected>Sujet de votre message</option>
+                                <option>Demande d'information</option>
+                                <option>Réservation</option>
+                                <option>Groupe/Entreprise</option>
+                                <option>Autre</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea placeholder="Votre message" rows="5" required aria-label="Message"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-submit">Envoyer le message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Colonne 1 : À propos -->
+                <div class="footer-col">
+                    <h3>Voyage<span>Aventure</span></h3>
+                    <p>Votre partenaire pour des aventures locales authentiques et responsables depuis 2010.</p>
+                </div>
+                
+                <!-- Colonne 2 : Navigation -->
+                <div class="footer-col">
+                    <h4>Liens Rapides</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#circuits">Circuits</a></li>
+                        <li><a href="#activites">Activités</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Colonne 3 : Informations légales -->
+                <div class="footer-col">
+                    <h4>Informations</h4>
+                    <ul>
+                        <li><a href="#">Mentions légales</a></li>
+                        <li><a href="#">Politique de confidentialité</a></li>
+                        <li><a href="#">Conditions générales</a></li>
+                        <li><a href="#">Blog voyage</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Colonne 4 : Newsletter -->
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Inscrivez-vous pour recevoir nos offres exclusives.</p>
+                    <div class="newsletter">
+                        <input type="email" placeholder="Votre email" aria-label="Email pour newsletter">
+                        <button type="submit" aria-label="S'abonner"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Copyright -->
+            <div class="footer-bottom">
+                <p>&copy; 2024 VoyageAventure. Tous droits réservés. | Site créé pour projet académique</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bouton Retour en haut -->
+    <button id="backToTop" class="back-to-top" aria-label="Retour en haut">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Scripts JavaScript -->
+    
+    <!-- Swiper JS (pour le carousel) -->
+    <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+    
+    <!-- Leaflet JS (pour la carte) -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    
+    <!-- Notre script principal -->
+    <script src="script.js"></script>
+</body>
+</html>

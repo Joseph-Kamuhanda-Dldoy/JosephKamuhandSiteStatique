@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Circuits - VoyageAventure</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Voyage<span>Aventure</span></a>
+            <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Accueil</a></li>
+                <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+                <li><a href="circuits.html" class="nav-link active">Circuits</a></li>
+                <li><a href="activites.html" class="nav-link">Activités</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="reservation.html" class="btn-reserver">Réserver</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- En-tête -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Nos Circuits</h1>
+            <p>Des itinéraires complets pour une expérience totale</p>
+        </div>
+    </section>
+
+    <!-- Filtres -->
+    <section class="circuits-filters">
+        <div class="container">
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">Tous</button>
+                <button class="filter-btn" data-filter="aventure">Aventure</button>
+                <button class="filter-btn" data-filter="decouverte">Découverte</button>
+                <button class="filter-btn" data-filter="famille">Famille</button>
+                <button class="filter-btn" data-filter="romantique">Romantique</button>
+                <button class="filter-btn" data-filter="luxe">Luxe</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Circuits -->
+    <section class="circuits-list">
+        <div class="container">
+            <!-- Circuit Aventure -->
+            <div class="circuit-full-card" data-category="aventure" id="aventure">
+                <div class="circuit-full-header">
+                    <span class="circuit-category">Aventure</span>
+                    <span class="circuit-duration">5 jours / 4 nuits</span>
+                </div>
+                <div class="circuit-full-body">
+                    <div class="circuit-full-img">
+                        <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Traversée des Alpes">
+                    </div>
+                    <div class="circuit-full-content">
+                        <h2>Traversée des Alpes</h2>
+                        <div class="circuit-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.5/5 (128 avis)</span>
+                        </div>
+                        
+                        <div class="circuit-description">
+                            <h3>Description :</h3>
+                            <p>Une aventure complète en haute montagne avec ascension de sommets, nuits en refuge et découverte de la faune alpine.</p>
+                        </div>
+                        
+                        <div class="circuit-itinerary">
+                            <h3>Itinéraire :</h3>
+                            <div class="day">
+                                <h4>Jour 1 : Arrivée et acclimatation</h4>
+                                <p>Accueil à Grenoble, transfert vers le village de départ, randonnée d'acclimatation.</p>
+                            </div>
+                            <div class="day">
+                                <h4>Jour 2-4 : Randonnée alpine</h4>
+                                <p>Traversée de plusieurs cols, nuits en refuge avec dîner typique.</p>
+                            </div>
+                            <div class="day">
+                                <h4>Jour 5 : Descente et départ</h4>
+                                <p>Dernière ascension, descente vers la vallée et retour à Grenoble.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="circuit-includes">
+                            <h3>Ce qui est inclus :</h3>
+                            <div class="includes-grid">
+                                <div class="include-item">
+                                    <i class="fas fa-check"></i>
+                                    <span>Guide de montagne</span>
+                                </div>
+                                <div class="include-item">
+                                    <i class="fas fa-check"></i>
+                                    <span>4 nuits en refuge</span>
+                                </div>
+                                <div class="include-item">
+                                    <i class="fas fa-check"></i>
+                                    <span>Pension complète</span>
+                                </div>
+                                <div class="include-item">
+                                    <i class="fas fa-check"></i>
+                                    <span>Matériel technique</span>
+                                </div>
+                                <div class="include-item">
+                                    <i class="fas fa-check"></i>
+                                    <span>Transferts</span>
+                                </div>
+                                <div class="include-item">
+                                    <i class="fas fa-check"></i>
+                                    <span>Assurance activité</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="circuit-price-action">
+                            <div class="price-info">
+                                <span class="price-from">À partir de</span>
+                                <span class="price">499€</span>
+                                <span class="price-person">par personne</span>
+                            </div>
+                            <a href="reservation.html?circuit=alpes" class="btn-hero">Réserver ce circuit</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Circuit Découverte -->
+            <div class="circuit-full-card" data-category="decouverte" id="decouverte">
+                <div class="circuit-full-header">
+                    <span class="circuit-category">Découverte</span>
+                    <span class="circuit-duration">3 jours / 2 nuits</span>
+                </div>
+                <div class="circuit-full-body">
+                    <div class="circuit-full-img">
+                        <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Route des Vins">
+                    </div>
+                    <div class="circuit-full-content">
+                        <h2>Route des Vins</h2>
+                        <!-- Même structure que le circuit précédent -->
+                        <div class="circuit-price-action">
+                            <div class="price-info">
+                                <span class="price-from">À partir de</span>
+                                <span class="price">299€</span>
+                                <span class="price-person">par personne</span>
+                            </div>
+                            <a href="reservation.html?circuit=vins" class="btn-hero">Réserver ce circuit</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Circuits -->
+    <section class="faq-circuits">
+        <div class="container">
+            <h2 class="section-title">Questions sur les <span>Circuits</span></h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3><i class="fas fa-question-circle"></i> Niveau physique requis ?</h3>
+                    <p>Chaque circuit est classé par niveau. Consultez les détails pour connaître les exigences.</p>
+                </div>
+                <div class="faq-item">
+                    <h3><i class="fas fa-question-circle"></i> Matériel à prévoir ?</h3>
+                    <p>Nous fournissons le matériel technique. Liste des affaires personnelles envoyée à la réservation.</p>
+                </div>
+                <div class="faq-item">
+                    <h3><i class="fas fa-question-circle"></i> Annulation et modification ?</h3>
+                    <p>Annulation gratuite jusqu'à 15 jours avant. Modifications possibles selon disponibilité.</p>
+                </div>
+                <div class="faq-item">
+                    <h3><i class="fas fa-question-circle"></i> Groupe privé ?</h3>
+                    <p>Oui, tous nos circuits sont disponibles en groupe privé avec tarif dégressif.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <!-- Même footer -->
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

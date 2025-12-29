@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations - VoyageAventure</title>
+    
+    <!-- Mêmes liens CSS que index.html -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation (identique) -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Voyage<span>Aventure</span></a>
+            <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Accueil</a></li>
+                <li><a href="destinations.html" class="nav-link active">Destinations</a></li>
+                <li><a href="circuits.html" class="nav-link">Circuits</a></li>
+                <li><a href="activites.html" class="nav-link">Activités</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="reservation.html" class="btn-reserver">Réserver</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- En-tête de page -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Nos Destinations</h1>
+            <p>Découvrez nos régions phares pour des aventures inoubliables</p>
+        </div>
+    </section>
+
+    <!-- Section détaillée des destinations -->
+    <section class="destinations-detail">
+        <div class="container">
+            <!-- Destination 1 -->
+            <div class="destination-detail-card" id="alpes">
+                <div class="destination-detail-img">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Alpes">
+                </div>
+                <div class="destination-detail-content">
+                    <h2>Montagnes des Alpes</h2>
+                    <div class="destination-meta">
+                        <span><i class="fas fa-map-marker-alt"></i> Alpes Françaises</span>
+                        <span><i class="fas fa-calendar"></i> Toute l'année</span>
+                        <span><i class="fas fa-users"></i> 2-8 personnes</span>
+                    </div>
+                    <p>Explorez les sommets emblématiques des Alpes avec nos guides certifiés. Des randonnées adaptées à tous les niveaux, des nuits en refuge authentique et des paysages à couper le souffle.</p>
+                    
+                    <div class="destination-features">
+                        <h3>Ce qui est inclus :</h3>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Guide de montagne diplômé</li>
+                            <li><i class="fas fa-check"></i> Hébergement en refuge</li>
+                            <li><i class="fas fa-check"></i> Pension complète</li>
+                            <li><i class="fas fa-check"></i> Matériel technique</li>
+                            <li><i class="fas fa-check"></i> Transport depuis Grenoble</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="destination-pricing">
+                        <h3>Tarifs :</h3>
+                        <div class="price-grid">
+                            <div class="price-item">
+                                <h4>3 jours</h4>
+                                <span class="price">299€</span>
+                                <span class="price-note">par personne</span>
+                            </div>
+                            <div class="price-item featured">
+                                <h4>5 jours</h4>
+                                <span class="price">499€</span>
+                                <span class="price-note">par personne</span>
+                                <span class="badge">Populaire</span>
+                            </div>
+                            <div class="price-item">
+                                <h4>7 jours</h4>
+                                <span class="price">699€</span>
+                                <span class="price-note">par personne</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="action-buttons">
+                        <a href="reservation.html?destination=alpes" class="btn-hero">Réserver maintenant</a>
+                        <a href="circuits.html#aventure" class="btn-circuit">Voir les circuits</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Destination 2 -->
+            <div class="destination-detail-card" id="cote">
+                <div class="destination-detail-img">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Côte Vermeille">
+                </div>
+                <div class="destination-detail-content">
+                    <h2>Côte Vermeille</h2>
+                    <div class="destination-meta">
+                        <span><i class="fas fa-map-marker-alt"></i> Pyrénées-Orientales</span>
+                        <span><i class="fas fa-calendar"></i> Avril à Octobre</span>
+                        <span><i class="fas fa-users"></i> 1-6 personnes</span>
+                    </div>
+                    <p>Découvrez les criques secrètes et les villages de pêcheurs de la Côte Vermeille. Kayak, snorkeling et randonnées côtières au programme.</p>
+                    
+                    <div class="destination-features">
+                        <h3>Activités disponibles :</h3>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Kayak de mer guidé</li>
+                            <li><i class="fas fa-check"></i> Snorkeling avec masque/tuba</li>
+                            <li><i class="fas fa-check"></i> Randonnée côtière</li>
+                            <li><i class="fas fa-check"></i> Dégustation de produits locaux</li>
+                            <li><i class="fas fa-check"></i> Visite de villages typiques</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="action-buttons">
+                        <a href="reservation.html?destination=cote" class="btn-hero">Réserver maintenant</a>
+                        <a href="activites.html#aquatique" class="btn-circuit">Voir les activités</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Destination 3 -->
+            <div class="destination-detail-card" id="vallee">
+                <div class="destination-detail-img">
+                    <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Vallée des Châteaux">
+                </div>
+                <div class="destination-detail-content">
+                    <h2>Vallée des Châteaux</h2>
+                    <div class="destination-meta">
+                        <span><i class="fas fa-map-marker-alt"></i> Loire Valley</span>
+                        <span><i class="fas fa-calendar"></i> Mars à Novembre</span>
+                        <span><i class="fas fa-users"></i> 2-12 personnes</span>
+                    </div>
+                    <p>Plongez dans l'histoire de France avec la visite des plus beaux châteaux de la Loire, accompagnée de dégustations de vins renommés.</p>
+                    
+                    <div class="destination-features">
+                        <h3>Visites incluses :</h3>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Château de Chambord</li>
+                            <li><i class="fas fa-check"></i> Château de Chenonceau</li>
+                            <li><i class="fas fa-check"></i> Château de Villandry et ses jardins</li>
+                            <li><i class="fas fa-check"></i> Dégustation dans 3 domaines viticoles</li>
+                            <li><i class="fas fa-check"></i> Hébergement en chambre d'hôtes</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="action-buttons">
+                        <a href="reservation.html?destination=vallee" class="btn-hero">Réserver maintenant</a>
+                        <a href="circuits.html#decouverte" class="btn-circuit">Voir les circuits</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (identique) -->
+    <footer class="footer">
+        <!-- Même footer que index.html -->
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activités - VoyageAventure</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Voyage<span>Aventure</span></a>
+            <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Accueil</a></li>
+                <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+                <li><a href="circuits.html" class="nav-link">Circuits</a></li>
+                <li><a href="activites.html" class="nav-link active">Activités</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="reservation.html" class="btn-reserver">Réserver</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- En-tête -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Activités à la Carte</h1>
+            <p>Composez votre séjour avec nos activités individuelles</p>
+        </div>
+    </section>
+
+    <!-- Filtres activités -->
+    <section class="activities-filters">
+        <div class="container">
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">Toutes</button>
+                <button class="filter-btn" data-filter="montagne"><i class="fas fa-mountain"></i> Montagne</button>
+                <button class="filter-btn" data-filter="eau"><i class="fas fa-water"></i> Eau</button>
+                <button class="filter-btn" data-filter="culture"><i class="fas fa-landmark"></i> Culture</button>
+                <button class="filter-btn" data-filter="gastronomie"><i class="fas fa-utensils"></i> Gastronomie</button>
+                <button class="filter-btn" data-filter="famille"><i class="fas fa-child"></i> Famille</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Grille d'activités -->
+    <section class="activities-grid-section">
+        <div class="container">
+            <div class="activities-grid">
+                <!-- Activité 1 -->
+                <div class="activity-detail-card" data-category="montagne" id="aquatique">
+                    <div class="activity-detail-img">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Randonnée">
+                        <span class="activity-duration">4 heures</span>
+                    </div>
+                    <div class="activity-detail-content">
+                        <div class="activity-header">
+                            <h2>Randonnée Guidée en Montagne</h2>
+                            <span class="activity-price">45€ / personne</span>
+                        </div>
+                        
+                        <div class="activity-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> Alpes / Pyrénées</span>
+                            <span><i class="fas fa-clock"></i> Départ 9h ou 14h</span>
+                            <span><i class="fas fa-users"></i> 2-8 personnes</span>
+                            <span><i class="fas fa-signal"></i> Niveau débutant à confirmé</span>
+                        </div>
+                        
+                        <div class="activity-description">
+                            <h3>Description :</h3>
+                            <p>Découverte des sentiers de montagne avec un guide naturaliste. Identification de la flore alpine, observation de la faune et points de vue spectaculaires.</p>
+                        </div>
+                        
+                        <div class="activity-details">
+                            <div class="details-column">
+                                <h4>Inclus :</h4>
+                                <ul>
+                                    <li><i class="fas fa-check"></i> Guide diplômé</li>
+                                    <li><i class="fas fa-check"></i> Bâtons de marche</li>
+                                    <li><i class="fas fa-check"></i> Encas énergétique</li>
+                                    <li><i class="fas fa-check"></i> Assurance activité</li>
+                                </ul>
+                            </div>
+                            <div class="details-column">
+                                <h4>À prévoir :</h4>
+                                <ul>
+                                    <li><i class="fas fa-shoe-prints"></i> Chaussures de randonnée</li>
+                                    <li><i class="fas fa-tshirt"></i> Vêtements adaptés</li>
+                                    <li><i class="fas fa-wine-bottle"></i> 1.5L d'eau</li>
+                                    <li><i class="fas fa-sun"></i> Crème solaire</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="activity-schedule">
+                            <h4>Prochains départs :</h4>
+                            <div class="schedule-dates">
+                                <span class="date-badge">Demain 9h</span>
+                                <span class="date-badge">Samedi 9h</span>
+                                <span class="date-badge">Dimanche 14h</span>
+                                <span class="date-badge">Mardi 9h</span>
+                            </div>
+                        </div>
+                        
+                        <div class="activity-actions">
+                            <a href="reservation.html?activity=randonnee" class="btn-hero">Réserver maintenant</a>
+                            <button class="btn-circuit" onclick="addToCart('randonnee')">
+                                <i class="fas fa-cart-plus"></i> Ajouter au panier
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Activité 2 -->
+                <div class="activity-detail-card" data-category="eau">
+                    <div class="activity-detail-img">
+                        <img src="https://images.unsplash.com/photo-1534008897995-27a23e859048?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Kayak">
+                       

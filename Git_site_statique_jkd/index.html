@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VoyageAventure - Accueil</title>
+    
+    <!-- SEO -->
+    <meta name="description" content="Agence de voyage locale spécialisée dans les aventures uniques">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css">
+    
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    
+    <!-- Notre CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation (identique sur toutes les pages) -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Voyage<span>Aventure</span></a>
+            
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Accueil</a></li>
+                <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+                <li><a href="circuits.html" class="nav-link">Circuits</a></li>
+                <li><a href="activites.html" class="nav-link">Activités</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="reservation.html" class="btn-reserver">Réserver</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Section Hero -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1>Vivez l'Aventure <span>Autrement</span></h1>
+                <p>Découvrez des expériences de voyage uniques, hors des sentiers battus</p>
+                <a href="#destinations" class="btn-hero">Explorer nos circuits</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Destinations (Aperçu) -->
+    <section class="destinations" id="destinations">
+        <div class="container">
+            <h2 class="section-title">Nos <span>Destinations</span></h2>
+            <p class="section-subtitle">Découvrez nos destinations phares</p>
+            
+            <div class="destinations-grid">
+                <div class="destination-card">
+                    <div class="destination-img">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Montagnes">
+                        <div class="destination-price">À partir de 299€</div>
+                    </div>
+                    <div class="destination-info">
+                        <h3>Montagnes des Alpes</h3>
+                        <p>Randonnées spectaculaires en haute montagne</p>
+                        <a href="destinations.html#alpes" class="btn-circuit">Voir détails</a>
+                    </div>
+                </div>
+                
+                <div class="destination-card">
+                    <div class="destination-img">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Plage">
+                        <div class="destination-price">À partir de 189€</div>
+                    </div>
+                    <div class="destination-info">
+                        <h3>Côte Vermeille</h3>
+                        <p>Kayak et plongée dans des eaux cristallines</p>
+                        <a href="destinations.html#cote" class="btn-circuit">Voir détails</a>
+                    </div>
+                </div>
+                
+                <div class="destination-card">
+                    <div class="destination-img">
+                        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Château">
+                        <div class="destination-price">À partir de 159€</div>
+                    </div>
+                    <div class="destination-info">
+                        <h3>Vallée des Châteaux</h3>
+                        <p>Histoire et vins dans un cadre enchanteur</p>
+                        <a href="destinations.html#vallee" class="btn-circuit">Voir détails</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center" style="margin-top: 3rem;">
+                <a href="destinations.html" class="btn-hero">Voir toutes les destinations</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Carte Interactive -->
+    <section class="map-section">
+        <div class="container">
+            <h2 class="section-title">Explorez Notre <span>Région</span></h2>
+            <p class="section-subtitle">Découvrez les points d'intérêt sur notre carte interactive</p>
+            
+            <div class="map-container">
+                <!-- IMPORTANT : La carte Leaflet a besoin d'un ID et d'une hauteur fixe -->
+                <div id="map" style="height: 500px;"></div>
+                
+                <div class="map-legend">
+                    <h4>Légende :</h4>
+                    <ul>
+                        <li><i class="fas fa-hiking" style="color: #2ecc71;"></i> Randonnée</li>
+                        <li><i class="fas fa-utensils" style="color: #e74c3c;"></i> Restauration</li>
+                        <li><i class="fas fa-bed" style="color: #3498db;"></i> Hébergement</li>
+                        <li><i class="fas fa-camera" style="color: #9b59b6;"></i> Photo</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Témoignages -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Ils ont <span>Voyagé</span> avec Nous</h2>
+            
+            <div class="swiper testimonialSwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Une expérience inoubliable ! Les guides étaient passionnés et attentifs."</p>
+                            <div class="testimonial-author">
+                                <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Marie">
+                                <div>
+                                    <h4>Marie L.</h4>
+                                    <span>Circuit Montagne - Juin 2023</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="swiper-slide testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Parfait pour une escapade en famille. Les enfants ont adoré les activités."</p>
+                            <div class="testimonial-author">
+                                <img src="https://randomuser.me/api/portraits/men/54.jpg" alt="Thomas">
+                                <div>
+                                    <h4>Thomas R.</h4>
+                                    <span>Aventure Familiale - Août 2023</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="swiper-slide testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Organisation impeccable et paysages à couper le souffle. Je recommande !"</p>
+                            <div class="testimonial-author">
+                                <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Sophie">
+                                <div>
+                                    <h4>Sophie M.</h4>
+                                    <span>Route des Vins - Mai 2023</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (identique sur toutes les pages) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Voyage<span>Aventure</span></h3>
+                    <p>Votre partenaire pour des aventures locales authentiques</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="circuits.html">Circuits</a></li>
+                        <li><a href="activites.html">Activités</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="contact.html">Nous contacter</a></li>
+                        <li><a href="reservation.html">Réserver</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Recevez nos offres exclusives</p>
+                    <div class="newsletter">
+                        <input type="email" placeholder="Votre email">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 VoyageAventure. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bouton Back to Top -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <!-- <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script> -->
+
+    <!-- Pour Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Pour Swiper JS -->
+    <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+
+    <!-- Votre script.js -->
+    <script src="script.js"></script>
+</body>
+</html>
